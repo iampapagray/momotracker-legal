@@ -1,4 +1,4 @@
-# Privacy Policy — MoMo Tracker
+# Privacy Policy — Ledgit
 
 **Last updated:** June 5, 2026
 **Developer:** John Graham ([@iampapagray](https://github.com/iampapagray))
@@ -8,14 +8,14 @@
 
 ## Overview
 
-MoMo Tracker is a personal finance app built for Ghanaian Mobile Money users. Your privacy is a core design principle of this app. All financial data is stored **locally on your device by default** — no account is required and no transaction data is sent to any server as part of normal app use.
+Ledgit is a personal finance app built for Ghanaian Mobile Money users. Your privacy is a core design principle of this app. All financial data is stored **locally on your device by default** — no account is required and no transaction data is sent to any server as part of normal app use.
 
 ---
 
 ## 1. Data We Collect and How It Is Used
 
 ### 1.1 Transaction Data
-All MoMo transaction data parsed by the app (amounts, dates, counterparties, categories, balances) is stored exclusively in a SQLite database **on your device**. This data is never transmitted to MoMo Tracker servers or any third party as part of the free plan.
+All MoMo transaction data parsed by the app (amounts, dates, counterparties, categories, balances) is stored exclusively in a SQLite database **on your device**. This data is never transmitted to Ledgit servers or any third party as part of the free plan.
 
 ### 1.2 SMS Access (Android)
 On Android, the app requests permission to read incoming SMS messages in order to automatically detect and import MoMo transaction notifications from MTN MoMo (`MobileMoney`), Telecel Cash (`T-CASH`), and AirtelTigo Money (`ATMoney`).
@@ -30,21 +30,21 @@ On iPhone and iPad, the app may detect when MoMo SMS text is present on your cli
 ### 1.4 AI Monthly Report
 When you generate an AI-powered monthly report, the app sends **anonymised, aggregated spending totals** to Anthropic's API (e.g. "Food: GHS 400, Transport: GHS 120"). No individual transaction details, counterparty names, phone numbers, or personally identifiable information are included in this request. The aggregated figures are used solely to generate the report text and are not retained by Anthropic beyond the API call.
 
-### 1.5 Cloud Backup (Tracker Plus — opt-in)
-Users who subscribe to Tracker Plus may enable optional cloud backup. When enabled, your transaction data is encrypted and synced to Supabase, a third-party cloud database provider. This feature is **entirely opt-in** and can be disabled at any time from Settings. When disabled, no data is synced. Supabase's privacy policy is available at [supabase.com/privacy](https://supabase.com/privacy).
+### 1.5 Cloud Backup (Ledgit Pro — opt-in)
+Users who subscribe to Ledgit Pro may enable optional cloud backup. When enabled, your transaction data is encrypted and synced to Supabase, a third-party cloud database provider. This feature is **entirely opt-in** and can be disabled at any time from Settings. When disabled, no data is synced. Supabase's privacy policy is available at [supabase.com/privacy](https://supabase.com/privacy).
 
 ### 1.6 In-App Purchases and Subscriptions
-Tracker Plus subscriptions are processed by **Apple** (iOS) or **Google** (Android) through their respective app stores. Subscription state is managed by **RevenueCat**, which receives your anonymised store receipt data to verify your subscription status. No payment card details are ever handled by MoMo Tracker. RevenueCat's privacy policy is available at [revenuecat.com/privacy](https://www.revenuecat.com/privacy).
+Ledgit Pro subscriptions are processed by **Apple** (iOS) or **Google** (Android) through their respective app stores. Subscription state is managed by **RevenueCat**, which receives your anonymised store receipt data to verify your subscription status. No payment card details are ever handled by Ledgit. RevenueCat's privacy policy is available at [revenuecat.com/privacy](https://www.revenuecat.com/privacy).
 
 ### 1.7 Biometric Authentication
 If you enable the biometric app lock, authentication is handled entirely by your device's operating system:
 - **iOS:** Face ID / Touch ID via Apple's system APIs
 - **Android:** Fingerprint / Face Unlock via Android's BiometricPrompt API
 
-Biometric data is never accessed, stored, or transmitted by MoMo Tracker.
+Biometric data is never accessed, stored, or transmitted by Ledgit.
 
 ### 1.8 Home Screen Widgets
-On both Android and iOS, MoMo Tracker offers home screen widgets (Balance, Budget, Goals, Recent Transactions). These widgets read data from the local on-device database only. No widget data is transmitted externally.
+On both Android and iOS, Ledgit offers home screen widgets (Balance, Budget, Goals, Recent Transactions). These widgets read data from the local on-device database only. No widget data is transmitted externally.
 
 ---
 
@@ -77,7 +77,7 @@ The following third-party services may process limited data as described above:
 | Service | Purpose | Privacy Policy |
 |---|---|---|
 | Anthropic | AI monthly report generation (aggregated data only) | [anthropic.com/privacy](https://www.anthropic.com/privacy) |
-| Supabase | Cloud backup for Tracker Plus subscribers (opt-in) | [supabase.com/privacy](https://supabase.com/privacy) |
+| Supabase | Cloud backup for Ledgit Pro subscribers (opt-in) | [supabase.com/privacy](https://supabase.com/privacy) |
 | RevenueCat | Subscription management | [revenuecat.com/privacy](https://www.revenuecat.com/privacy) |
 | Apple App Store | Payment processing for subscriptions (iOS) | [apple.com/legal/privacy](https://www.apple.com/legal/privacy/) |
 | Google Play | Payment processing for subscriptions (Android) | [policies.google.com/privacy](https://policies.google.com/privacy) |
@@ -87,14 +87,14 @@ The following third-party services may process limited data as described above:
 ## 5. Data Retention and Deletion
 
 - All locally stored data (transactions, budgets, goals, settings) can be permanently deleted by uninstalling the app.
-- If you use cloud backup (Tracker Plus), you can delete your cloud data at any time from **Settings → Account → Delete Cloud Data**.
+- If you use cloud backup (Ledgit Pro), you can delete your cloud data at any time from **Settings → Account → Delete Cloud Data**.
 - We do not retain any transaction data on our servers for free plan users.
 
 ---
 
 ## 6. Children's Privacy
 
-MoMo Tracker is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, please contact us at iampapagray@gmail.com and we will delete it promptly.
+Ledgit is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, please contact us at iampapagray@gmail.com and we will delete it promptly.
 
 ---
 
